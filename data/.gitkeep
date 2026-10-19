@@ -1,0 +1,15 @@
+# Place extracted D2R data files here:
+#
+# Required files (from data/global/excel/):
+#   - UniqueItems.txt
+#   - SetItems.txt
+#   - MagicPrefix.txt
+#   - MagicSuffix.txt
+#   - Properties.txt
+#   - ItemStatCost.txt
+#   - Armor.txt
+#   - Weapons.txt
+#   - Misc.txt
+#
+# Extract using CascView or similar tool from D2R's CASC archives.
+# These files are not committed to the repo (copyright reasons).
