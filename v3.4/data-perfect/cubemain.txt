@@ -236,6 +236,8 @@ Perfect Mod: Normal Armor + 2 ID Scrolls -> Superior	1				100					3	"armo,nor"	"
 Perfect Mod: Normal Weapon + 2 ID Scrolls -> Superior	1				100					3	"weap,nor"	"isc,qty=2"						"usetype,hiq"																																																																																							0
 Perfect Mod: Low Quality Armor + 2 ID Scrolls -> Superior	1				100					3	"armo,low"	"isc,qty=2"						"usetype,hiq"																																																																																							0
 Perfect Mod: Low Quality Weapon + 2 ID Scrolls -> Superior	1				100					3	"weap,low"	"isc,qty=2"						"usetype,hiq"																																																																																							0
+Perfect Mod: Armor + 1 TP Scroll -> Max Sockets	1				100					2	"armo,nos"	tsc						useitem				sock			6	6																																																																															0
+Perfect Mod: Weapon + 1 TP Scroll -> Max Sockets	1				100					2	"weap,nos"	tsc						useitem				sock			6	6																																																																															0
 Perfect Mod: Body Armor (no sockets) + 1 Key -> 1 Socket	1				100					2	"tors,nos"	key						useitem				sock			1	1																																																																															0
 Perfect Mod: Body Armor (no sockets) + 1 Key + 1 TP Scroll -> 2 Sockets	1				100					3	"tors,nos"	key	tsc					useitem				sock			2	2																																																																															0
 Perfect Mod: Body Armor (no sockets) + 1 Key + 2 TP Scrolls -> 3 Sockets	1				100					4	"tors,nos"	key	"tsc,qty=2"					useitem				sock			3	3																																																																															0

@@ -12,6 +12,7 @@ Modifies D2R data files so that when items drop, they always have:
 
 Plus **custom cube recipes** for:
 - Choose sockets (respects item level rules)
+- Max sockets on an armor or weapon in one recipe
 - Make items ethereal
 - Upgrade item tiers (Normal → Exceptional → Elite)
 - Upgrade to Superior quality
@@ -46,6 +47,7 @@ python tools/perfect_114d.py
 | Recipe | Input | Result |
 |--------|-------|--------|
 | **Choose Sockets** | Body armor, helm, shield or weapon (no sockets) + 1 Key + N TP Scrolls | N+1 sockets, capped at the item's natural limit** |
+| **Max Sockets** | Armor or weapon (no sockets) + 1 TP Scroll | Its natural maximum sockets** |
 | **Make Ethereal** | Armor + 1 ID Scroll | Ethereal armor (+50% defense) |
 | **Make Ethereal** | Weapon + 1 ID Scroll | Ethereal weapon (+50% damage) |
 | **Normal → Exceptional** | Normal-tier armor/weapon + 2 TP Scrolls | Exceptional tier |
@@ -65,7 +67,7 @@ python tools/perfect_114d.py
 
 Use loose scrolls, not tomes. The different scroll counts keep each recipe distinct, and no vanilla recipe uses only an item plus TP or ID scrolls, so none of these conflict with vanilla recipes.
 
-**Key alone = 1 socket, key + 1 TP = 2, key + 2 TP = 3, and so on (up to 6 for body armor and weapons, 4 for shields, 3 for helms). The item must have no sockets; the game can't add sockets to an item that already has some. If you ask for more than the item can naturally have, you get its natural maximum. The cube may use a whole stack of keys; it still counts as one key. No vanilla recipe uses keys. Belts, boots, gloves, rings and amulets can't have sockets, so the recipe ignores them.
+**Max Sockets puts a no-socket armor or weapon's full natural socket count on it in one go (1 TP Scroll, no key). Choose Sockets: key alone = 1 socket, key + 1 TP = 2, key + 2 TP = 3, and so on (up to 6 for body armor and weapons, 4 for shields, 3 for helms). The item must have no sockets; the game can't add sockets to an item that already has some. If you ask for more than the item can naturally have, you get its natural maximum. The cube may use a whole stack of keys; it still counts as one key. No vanilla recipe uses keys. Belts, boots, gloves, rings and amulets can't have sockets, so both socket recipes ignore them.
 
 ***The charm recipes take any magic charm of that size, whatever its item level, and give you a new charm with fixed affixes. The new charm's item level is fixed at 75 (Vita grand charm: 99), so the old charm's level doesn't carry over. The affixes match that new level, but the recipe still ignores what the input charm could have rolled. Unique charms (Gheed's Fortune, Annihilus) aren't magic, so the recipes ignore them. The Vita grand charm uses the +41-45 life tier (affix level 91), not the +46-50 tier: that tier needs affix level 110, but the game caps affix level at 99, so it can never roll on a real drop. No vanilla recipe uses Stamina, Minor Healing, Minor Mana or Light Healing Potions with a charm.
 
@@ -117,7 +119,7 @@ These cannot be changed via TXT files:
 
 - **Magic affix count**: Still randomly 1-2 affixes
 - **Rare affix count**: Still randomly 2-6 affixes  
-- **Socket count**: Still random 1-N (use the Choose Sockets cube recipe)
+- **Socket count**: Still random 1-N (use the Max Sockets or Choose Sockets cube recipe)
 - **Remove ethereal**: Not possible (one-way flag)
 
 The mod ensures **values are perfect** - but the **number of affixes** on magic/rare items is still random.
